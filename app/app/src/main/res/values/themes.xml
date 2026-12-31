@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.ReBatchName" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

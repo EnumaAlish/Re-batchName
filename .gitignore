@@ -1,0 +1,16 @@
+# Gradle / Android 构建产物
+app/.gradle/
+app/build/
+app/app/build/
+
+# 本机 SDK 路径
+app/local.properties
+
+# IDE / 系统
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# WorkBuddy 项目记忆
+.workbuddy/
